@@ -13,11 +13,14 @@ Indie developer in Thailand. I build websites, small tools and bots with a small
 | 🧮 **[exam-tools](https://github.com/coolboy450/exam-tools)** | คำนวณคะแนนถ่วงน้ำหนัก + ตารางอ่านหนังสือ พิมพ์ได้ · Score calculator and study planner ([try it](https://coolboy450.github.io/exam-tools/)) |
 | 🧙 **[จอมเวทย์แสงดาว / Starlight Wizard](https://starlight-wizard.vercel.app/)** | เกมจอมเวทย์บนเบราว์เซอร์ เอฟเฟกต์พิกเซลสด 8 ด่าน บอสสองตัว · Browser wizard game with live pixel effects, 8 levels and two bosses |
 | 🔋 **[bt-battery-tray](https://github.com/coolboy450/bt-battery-tray)** | โชว์แบตหูฟังบลูทูธในถาดระบบ Windows พร้อมเตือนแบตต่ำ · Bluetooth battery in the Windows tray with a low-battery warning |
+| 🪪 **[noob-dev-portfolio](https://github.com/coolboy450/noob-dev-portfolio)** | เว็บพอร์ตโฟลิโอสองภาษา มีบัตร 3 มิติห้อยสายให้จับแกว่ง · Bilingual portfolio with a 3D lanyard ID card ([live](https://noob-dev-portfolio.vercel.app)) |
 | 🎬 **[Video editor](https://github.com/coolboy450/video-editor)** | ตัดต่อวิดีโอบนเบราว์เซอร์ ไฟล์ไม่ออกจากเครื่อง · Browser video editor, files stay on your device ([try it](https://coolboy450.github.io/video-editor/)) |
 | 🤖 **[claude-agent](https://github.com/coolboy450/claude-agent)** | ออฟฟิศพิกเซลของทีม AI ที่ทำงานผ่าน Claude Code CLI · A pixel-art AI team driven by the Claude Code CLI |
 | 📈 **[stock-trading-bot](https://github.com/coolboy450/stock-trading-bot)** | บอทหุ้นโหมดจำลอง (เงินสมมติเท่านั้น) ไม่ใช่คำแนะนำการลงทุน · Paper-trading bot, simulated money only, not financial advice |
 
 ## อ่านเรื่องราว · Read the story
+
+📺 [**ช่อง YouTube / YouTube channel**](https://www.youtube.com/@vynx.404)
 
 📖 [**Devlog ซีซัน 1 (30 ตอน) และซีซัน 2**](https://coolboy450.github.io/th/devlog/) · [English](https://coolboy450.github.io/devlog/): ทำทีม AI ได้ยังไง อะไรพัง อะไรเรียนรู้ · how the AI team was built, what broke, what I learned
 
